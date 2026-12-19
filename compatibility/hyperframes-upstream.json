@@ -1,9 +1,9 @@
 {
   "upstream": "heygen-com/hyperframes",
   "branch": "main",
-  "commit": "cbd684ee73f2d182aa18659bffe5d449bb2e3b33",
-  "latest_release": "v0.10.46",
-  "release_published_at": "2026-12-15T11:08:02Z",
-  "checked_at": "2026-12-18T10:37:25.070Z",
+  "commit": "200af3294075240424990a8ef5d8a47aced0341f",
+  "latest_release": "v0.10.50",
+  "release_published_at": "2026-12-19T08:53:33Z",
+  "checked_at": "2026-12-19T10:06:49.397Z",
   "policy": "Track documented behavior and compatibility surfaces; do not copy upstream implementation code."
 }
